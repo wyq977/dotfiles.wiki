@@ -1,7 +1,3 @@
-## [[MacOS | macos]]
-
-## [[Browsers | browsers]]
-
 ## [[Lenovo Legion 5 | Lenovo-Legion-5]]
 
 * [[Troubleshooting | Lenovo-Legion-5-troubleshooting]]
