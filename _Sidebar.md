@@ -1,5 +1,3 @@
-# [[Home | Home]]
-
 ## [[MacOS | macos]]
 
 ## [[Browsers | browsers]]
