@@ -1,4 +1,8 @@
-## [[MacBook Air | MacBookAir]]
+# [[Home | Home]]
+
+## [[MacOS | macos]]
+
+## [[Browsers | browsers]]
 
 ## [[Lenovo Legion 5 | Lenovo-Legion-5]]
 

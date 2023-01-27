@@ -1,8 +1,10 @@
 # [[Home | Home]]
 
-### [[MacBook Air | MacBookAir]]
+## [[MacOS | macos]]
 
-### [[Lenovo Legion 5 | Lenovo-Legion-5]]
+## [[Browsers | browsers]]
+
+## [[Lenovo Legion 5 | Lenovo-Legion-5]]
 
 * [[Troubleshooting | Lenovo-Legion-5-troubleshooting]]
 
