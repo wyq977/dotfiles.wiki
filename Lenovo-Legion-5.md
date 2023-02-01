@@ -66,7 +66,7 @@ Purge a pkg and its dependencies without destroying everything...
 
 Rstudio: download from https://www.rstudio.com/products/rstudio/download/ and `dpkg` install
 
-### Bugs/Misc things on Linux machine
+#### Bugs/Misc things on Linux machine
 
 With `renv` and VSCode, both the `languageserver` and `httpgd` needs to be
 installed on a per-project basic (on each `renv` library) to avoid VSCode popup.
@@ -77,6 +77,49 @@ Viewing data on VSCode is not great as it only supports
 `renv` snapshot type is important for a proper back up.
 
 * https://bookdown.org/yihui/rmarkdown/html-document.html
+
+#### preprocessCore BLAS lib problem
+
+With the default `OpenBLAS` installed for Matrix library, it seems that whenever
+some functions in the package `preprocessCore` is called, a error like this will
+occur:
+
+```
+ERROR; return code from pthread_create() is 22
+
+
+Error in rma(my.affy, normalize = F, background = F) : 
+  ERROR; return code from pthread_create() is 22
+```
+
+I have read some info. on Google as well as the github's Repo issues. The 
+solutions seems to be install the github version manually, with the option
+of `--disable-threading`.
+
+However, that did not work in my case, might have been the `renv` I used.
+
+I came across a Docker image solved this by switching to Atlas BLAS lib.
+
+https://hub.docker.com/r/vladpopovici/rserver
+
+#### Switching Lib on Pop!_OS/Ubuntu
+
+Details: https://csantill.github.io/RPerformanceWBLAS/
+
+After installing BLAS lib
+
+```shell
+# install OpenBLAS ATLAS
+sudo apt-get install libopenblas-base libatlas3-base
+# change libblas
+sudo update-alternatives --config libblas.so.3-x86_64-linux-gnu
+```
+
+
+#### TODO
+
+1. Speed comparison: I don't think it will be big diff.
+2. Check if multi-threading is possible
 
 ### Miniforge
 
