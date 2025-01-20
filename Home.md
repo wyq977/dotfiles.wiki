@@ -2,6 +2,16 @@
 
 *Here I document details or miscellaneous things not in src*
 
+### Disable message on terminal
+
+Ref: https://gist.github.com/olety/cd3996605429c35b338e992d2df7708a
+
+```bash
+cd ~
+touch .hushlogin
+# To rollback the changes, just rm .hushlogin
+```
+
 ### Disable the red dot in system preferences
 
 
